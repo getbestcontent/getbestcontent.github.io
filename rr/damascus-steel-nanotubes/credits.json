@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "episode": "ebddf4b819d6",
+  "title": "Damascus Steel & Ancient Carbon Nanotubes",
+  "versions": [
+    {
+      "id": "v011999738870",
+      "date": "2026-10-26",
+      "photos": [
+        {
+          "title": "Sword (Shamshir) with Scabbard and Belt (The Met 31130)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/31130",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Knife with an Ivory Handle and Qur'anic Inscriptions (The Met 444626)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/444626",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Saber (Shamshir) with Scabbard (The Met 31128)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/31128",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) (The Met 31024)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/31024",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) with Scabbard Chape and Sling Straps (The Met 30986)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/30986",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) (The Met 30975)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/30975",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) with Scabbard (The Met 30905)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/30905",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) (The Met 30903)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/30903",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sword (Shamshir) with Scabbard (The Met 30970)",
+          "author": "The Metropolitan Museum of Art",
+          "notice": "",
+          "source": "https://www.metmuseum.org/art/collection/search/30970",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        }
+      ],
+      "music": [
+        {
+          "title": "Mysterious Ambient",
+          "author": "dlolbful",
+          "notice": "",
+          "source": "https://freesound.org/people/dlolbful/sounds/494319",
+          "licence": "cc0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Edited: cut, looped and mixed."
+        }
+      ],
+      "share_alike": false
+    }
+  ]
+}
