@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "episode": "5a98f4716aeb",
+  "title": "The Great Wall: The View from Space",
+  "versions": [
+    {
+      "id": "vfff864161de3",
+      "date": "2026-12-31",
+      "photos": [
+        {
+          "title": "1974 China Great Wall 01.jpg",
+          "author": "GraceMarcellaNorman",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:1974_China_Great_Wall_01.jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "China - Great Wall 3 (134013731).jpg",
+          "author": "McKay Savage from London, UK",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:China_-_Great_Wall_3_(134013731).jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "William Stukeley, RP-P-OB-32.857.jpg",
+          "author": "Rijksmuseum",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:William_Stukeley,_RP-P-OB-32.857.jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "China (Beijing) The Great Wall, one of the World Wonders (25060420037).jpg",
+          "author": "Güldem Üstün from Istanbul, TURKEY",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:China_(Beijing)_The_Great_Wall,_one_of_the_World_Wonders_(25060420037).jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "China (Beijing) Another view of the Great Walls (39033501935).jpg",
+          "author": "Güldem Üstün from Istanbul, TURKEY",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:China_(Beijing)_Another_view_of_the_Great_Walls_(39033501935).jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Broken Great Wall (11622146575).jpg",
+          "author": "Matt Ming from Beijing, China",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Broken_Great_Wall_(11622146575).jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Great Wall of China crossing hilly terrain, China, ca.1917-1923 (IMP-YDS-RG224-OV1-0000-0010).jpg",
+          "author": "author on source page",
+          "notice": "Unknown",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_crossing_hilly_terrain,_China,_ca.1917-1923_(IMP-YDS-RG224-OV1-0000-0010).jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_crossing_hilly_terrain,_China,_ca.1917-1923_(IMP-YDS-RG224-OV1-0000-0010).jpg",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "China - Great Wall 5 (134015564).jpg",
+          "author": "McKay Savage from London, UK",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:China_-_Great_Wall_5_(134015564).jpg",
+          "licence": "CC BY 2.0",
+          "licence_url": "https://creativecommons.org/licenses/by/2.0",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Operator-supplied image",
+          "author": "NASA / Leroy Chiao",
+          "notice": "",
+          "source": "https://images.nasa.gov/details/iss010e08497",
+          "licence": "PD-USGov-NASA",
+          "licence_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        }
+      ],
+      "music": [],
+      "share_alike": false
+    }
+  ]
+}
