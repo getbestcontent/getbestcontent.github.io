@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "episode": "1a96ca631358",
+  "title": "The Sphinx's Nose: Who Broke It?",
+  "versions": [
+    {
+      "id": "v2e003015c96d",
+      "date": "2027-01-02",
+      "photos": [
+        {
+          "title": "Francis Frith - The Great Pyramid and the Great Sphinx, Egypt - Google Art Project.jpg",
+          "author": "Francis Frith",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Francis_Frith_-_The_Great_Pyramid_and_the_Great_Sphinx,_Egypt_-_Google_Art_Project.jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Francis_Frith_-_The_Great_Pyramid_and_the_Great_Sphinx,_Egypt_-_Google_Art_Project.jpg",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "The Great Sphinx, Giza, GG, EGY (47850553762).jpg",
+          "author": "Warren LeMay from Chicago, IL, United States",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Giza,_GG,_EGY_(47850553762).jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Pyramides de Memphis. Vue du Sphinx et de la Grande Pyramide, prise du sud-est (NYPL b14212718-1268179).jpg",
+          "author": "author on source page",
+          "notice": "Impr. impériale",
+          "source": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_du_Sphinx_et_de_la_Grande_Pyramide,_prise_du_sud-est_(NYPL_b14212718-1268179).jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_du_Sphinx_et_de_la_Grande_Pyramide,_prise_du_sud-est_(NYPL_b14212718-1268179).jpg",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Operator-supplied image",
+          "author": "John Beasley Greene, c. 1853, Cleveland Museum of Art, 2009.277",
+          "notice": "",
+          "source": "https://www.clevelandart.org/art/2009.277",
+          "licence": "CC0",
+          "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Pyramides de Memphis. Vue du Sphinx et de la seconde pyramide, prise du levant (NYPL b14212718-1268180).jpg",
+          "author": "author on source page",
+          "notice": "Impr. impériale",
+          "source": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_du_Sphinx_et_de_la_seconde_pyramide,_prise_du_levant_(NYPL_b14212718-1268180).jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_du_Sphinx_et_de_la_seconde_pyramide,_prise_du_levant_(NYPL_b14212718-1268180).jpg",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sphinx with the third pyramid.jpg",
+          "author": "Hesham Ebaid",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Giza Great Sphinx (9793897126).jpg",
+          "author": "Gary Todd from Xinzheng, China",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Giza_Great_Sphinx_(9793897126).jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Sphinx en piramide van Gizeh, Bestanddeelnr 191-0111.jpg",
+          "author": "Willem van de Poll",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Sphinx_en_piramide_van_Gizeh,_Bestanddeelnr_191-0111.jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "The Great Sphinx, Giza, GG, EGY (40936132703).jpg",
+          "author": "Warren LeMay from Chicago, IL, United States",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Giza,_GG,_EGY_(40936132703).jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Great pyramid and sphinx, Egypt - The Perry Pictures. LCCN96502478.jpg",
+          "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_pyramid_and_sphinx,_Egypt_-_The_Perry_Pictures._LCCN96502478.jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Great_pyramid_and_sphinx,_Egypt_-_The_Perry_Pictures._LCCN96502478.jpg",
+          "changes": "Cropped, with motion and text added in the video; cropped, with text added in picture posts."
+        },
+        {
+          "title": "Pyramiden en Sfinx van Gizeh, RP-P-1896-A-19368-1207.jpg",
+          "author": "Rijksmuseum",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Pyramiden_en_Sfinx_van_Gizeh,_RP-P-1896-A-19368-1207.jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with text added in picture posts."
+        },
+        {
+          "title": "Egypt; the pyramids at Giza and the Sphinx. Colour Wellcome V0050141.jpg",
+          "author": "Wellcome Collection",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Egypt;_the_pyramids_at_Giza_and_the_Sphinx._Colour_Wellcome_V0050141.jpg",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0",
+          "changes": "Cropped, with text added in picture posts."
+        },
+        {
+          "title": "Pyramides de Memphis. Vue générale des pyramides et du Sphinx, prise au soleil couchant (NYPL b14212718-1268176).jpg",
+          "author": "author on source page",
+          "notice": "Impr. impériale",
+          "source": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_g%C3%A9n%C3%A9rale_des_pyramides_et_du_Sphinx,_prise_au_soleil_couchant_(NYPL_b14212718-1268176).jpg",
+          "licence": "Public domain",
+          "licence_url": "https://commons.wikimedia.org/wiki/File:Pyramides_de_Memphis._Vue_g%C3%A9n%C3%A9rale_des_pyramides_et_du_Sphinx,_prise_au_soleil_couchant_(NYPL_b14212718-1268176).jpg",
+          "changes": "Cropped, with text added in picture posts."
+        },
+        {
+          "title": "Hoofd van een sfinx en pyramiden in de woestijn De spinx (titel op object) Egyptische-Gezigten vierde zestal (serietitel) Egyptische-Gezigten (serietitel), RP-P-1904-3140.jpg",
+          "author": "Rijksmuseum",
+          "notice": "",
+          "source": "https://commons.wikimedia.org/wiki/File:Hoofd_van_een_sfinx_en_pyramiden_in_de_woestijn_De_spinx_(titel_op_object)_Egyptische-Gezigten_vierde_zestal_(serietitel)_Egyptische-Gezigten_(serietitel),_RP-P-1904-3140.jpg",
+          "licence": "CC0",
+          "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "changes": "Cropped, with text added in picture posts."
+        }
+      ],
+      "music": [],
+      "share_alike": false
+    }
+  ]
+}
